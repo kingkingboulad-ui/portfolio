@@ -1,0 +1,249 @@
+body {
+    background-color: #312f2f;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif !important;
+}
+
+
+  
+.navbar a {
+    color: white !important;
+}
+
+.navbar a:hover {
+    color: #ccc !important;
+}
+
+
+
+.navbar {
+    margin-inline: 50px !important;
+}
+
+.navbar ul {
+    border: 1px solid white;
+    border-radius: 17px;
+    padding: 5px;
+}
+
+
+.container {
+    width: 100%;
+}
+
+.container nav {
+    width: 100%;
+    background: linear-gradient(135deg, #ffffffb8, #d9d9d9);
+
+
+
+    margin-top: 30px;
+    border-radius: 20px;
+    text-align: end;
+    padding: 10px;
+
+
+
+}
+
+.container nav h3 {
+    font-weight: bold;
+    color: rgb(96, 92, 92);
+
+
+}
+
+img {
+    width: 500px;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.content {
+    margin: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+
+
+
+.buttons button {
+    margin: 5px;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    background: #444;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.navbar-brand {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.navbar-brand span {
+    color: silver;
+}
+
+.hello {
+    margin-bottom: 60px;
+    color: white;
+}
+
+#para {
+    transform: translateX(30px);
+}
+
+
+
+.hidden {
+    display: none !important;
+}
+
+
+
+.onload {
+    width: 600px;
+    height: 600px;
+    background: linear-gradient(135deg, #312f2f, #1a1a1a);
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 20px;
+    box-shadow: 0 0 40px rgba(255, 255, 255, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 2rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+    z-index: 1000;
+  }
+
+.close {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    font-size: 2rem;
+    color: #fff;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.close:hover {
+    color: #ff4d4d;
+}
+
+.onload h2 {
+    margin-top: 50px;
+    text-align: center;
+}
+
+.item {
+    transform: translateX(100px);
+    opacity: 0;
+    transition: all 0.8s ease;
+  }
+  
+  .item.show {
+    transform: translateX(0);
+    opacity: 1;
+  }
+.content img {
+    transform: translateX(-100px);
+    opacity: 0;
+    transition: all 0.8s ease;
+  }
+  
+  .content img.show {
+    transform: translateX(0);
+    opacity: 1;
+  }
+
+  body.blur > *:not(.onload) {
+    filter: blur(3px);
+    transition: filter 0.4s ease;
+  }
+  .navbar-toggler-icon{
+   
+    background-color: white;
+    border-radius: 3px;
+  }
+  .navbar-nav li{
+    margin-left: 10px;
+  }
+  
+@media (min-width:200px) and (max-width:992px) {
+    .content {
+        margin: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 40px;
+    }
+}
+
+@media (min-width:614px) and (max-width:734px) {
+    img {
+        width: 300px;
+        height: 300px;
+        object-fit: cover;
+        border-radius: 20px;
+    }
+
+    .item {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .navbar {
+        margin-inline: 200px !important;
+    }
+
+}
+
+@media (min-width:200px) and (max-width:734px) {
+    img {
+        width: 200px;
+        height: 200px;
+        object-fit: cover;
+        border-radius: 20px;
+    }
+
+    .item {
+        /* display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        flex-wrap: wrap; */
+        text-align: center;
+    }
+
+    .navbar {
+        margin-inline: 20px !important;
+    }
+
+    .navbar-brand {
+        font-size: 20px;
+        font-weight: bold;
+    }
+    .onload {
+        width: 400px;
+        height: 400px;
+    }
+}
+
+
+
